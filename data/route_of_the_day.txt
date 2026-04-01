@@ -1,0 +1,10 @@
+=== Garbage Collection Route — 2026-03-30 ===
+
+Total FULL bins : 3
+Estimated distance : 17.38 km
+
+  🏠  Depot (Home Base)
+  #1  Main Street
+  #2  Central Market
+  #3  Old City Gate
+  🏠  Depot (Home Base)

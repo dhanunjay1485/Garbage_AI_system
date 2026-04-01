@@ -1,0 +1,44 @@
+{
+  "locations": {
+    "Main Street": {
+      "x": 1.2,
+      "y": 3.4
+    },
+    "Park Avenue": {
+      "x": 4.5,
+      "y": 1.8
+    },
+    "Central Market": {
+      "x": 2.7,
+      "y": 5.1
+    },
+    "Bus Depot Road": {
+      "x": 6.0,
+      "y": 3.0
+    },
+    "Lake View Corner": {
+      "x": 3.3,
+      "y": 7.2
+    },
+    "Green Park": {
+      "x": 7.5,
+      "y": 5.5
+    },
+    "Old City Gate": {
+      "x": 0.8,
+      "y": 8.0
+    },
+    "School Zone": {
+      "x": 5.2,
+      "y": 0.5
+    },
+    "Maisammaguda": {
+      "x": 1.0,
+      "y": 5.0
+    },
+    "kompally": {
+      "x": 1.0,
+      "y": 4.5
+    }
+  }
+}
